@@ -21,5 +21,5 @@
 
 <h3 align="center">🎧 Now Playing</h3>
 <div align="center">
-  <img src="https://spotify-recently-played-readme.vercel.app/api?user=ojw9zl8hpdg089jv86uzrrxqz" alt="Spotify Recently Played" />
+  <img src="[https://spotify-recently-played-readme.vercel.app/api?user=ojw9zl8hpdg089jv86uzrrxqz](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=ojw9zl8hpdg089jv86uzrrxqz&count=7&album=1&text_color=9146a0&artist_color=1f68bd&meta_color=f2f2f2)" alt="Spotify Recently Played" />
 </div>
