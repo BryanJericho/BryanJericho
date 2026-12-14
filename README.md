@@ -20,7 +20,7 @@
 </div>
 
 <h3 align="center">🎧 Now Playing</h3>
-<div>
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=ojw9zl8hpdg089jv86uzrrxqz&amp;theme=dark&amp;count=7&amp;album=1&amp;text_color=9146a0&amp;artist_color=1f68bd&amp;meta_color=f2f2f2" />
   <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=ojw9zl8hpdg089jv86uzrrxqz&amp;theme=light&amp;count=7&amp;album=1&amp;text_color=9146a0&amp;artist_color=1f68bd&amp;meta_color=f2f2f2" />
