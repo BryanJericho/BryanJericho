@@ -1,4 +1,4 @@
-<h2 align="center">Hi 👋, I'm Bryan Jericho</h2>
+<h2 align="center">Hi!, I'm Bryan Jericho</h2>
 <p align="center">Data Scientist & ML Engineer</p>
 
 <h3 align="center">🛠️ Tech Stack</h3>
