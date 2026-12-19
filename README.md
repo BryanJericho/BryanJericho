@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://bryanjericho.me">
+    <img src="tokyo.svg" width="100%" alt="My last year of GitHub contributions as an animated Tokyo city" />
+  </a>
+</p>
+
 <h3 align="center">🎁 My 2026 Wrapped</h3>
 
 <p align="center">
