@@ -1,0 +1,28 @@
+name: Tokyo City
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: chunxubioinfor/commit-diorama@6ec986a2c2ce80fc7dec7300f0c7f3741ccc692b # v1.0.3
+        with:
+          themes: tokyo
+      - name: Publish to the diorama branch
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd commit-diorama
+          git init -q -b diorama
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tokyo.svg
+          git commit -q -m "Update Tokyo city"
+          git push -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" diorama
